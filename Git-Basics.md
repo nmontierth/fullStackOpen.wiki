@@ -90,13 +90,13 @@ Each commit stores the full content of the project along with an ID, message, da
   *********************************************************************************************************************************
   
 ### Short Status
-    git status -s
-    Displays two columns-- the left one is the staging area, the right is the project directory.
-    M --> modified
-    A --> added
-    ?? --> not added yet to staging area
-    Green --> in staging area
-    Red --> not yet in staging area
+    `git status -s`
+Displays two columns-- the left one is the staging area, the right is the project directory.
+M --> modified
+A --> added
+?? --> not added yet to staging area
+Green --> in staging area
+Red --> not yet in staging area
 ### Viewing Staged and Unstaged Changes
     git diff --staged --> difference between staged and committed
     git diff --> difference between working directory and staged
