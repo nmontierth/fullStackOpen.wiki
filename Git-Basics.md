@@ -42,8 +42,8 @@ git config --help or git config -h
     Say we decide to delete file2 from our project directory. To also remove it from the staging area, run git add file2
     Now, both the staging area and project directory only contain file1. We can commit this to the repository by once again running 
     git commit -m "message".
-    
-    Each commit stores the full content of the project along with an ID, message, date time, author and complete snapshot.
+
+Each commit stores the full content of the project along with an ID, message, date time, author and complete snapshot.
     
 ### Staging files
   git status --> shows which files have been committed, etc.
