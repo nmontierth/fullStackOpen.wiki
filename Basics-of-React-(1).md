@@ -1,0 +1,44 @@
+# a. The Basics of React
+## React Components
+Components are easy to create. The idea of React is that an entire application can be built using a bunch of simple, universal components. Components take the form of JS functions and are created in the following way:
+```
+const Hello = () => {
+  return(
+    <div>
+      <p>Sup foo</p>
+    </div>
+}
+```
+
+The contents of a React component should be contained within one root element `<div>ALL CONTENTS</div>`. Or, contents could be contained in a tabular fashion `[ALL CONTENTS]` or within a fragment `<>ALL CONTENTS</>`.
+
+## JSX
+Layout of React components is written using JSX. JSX returned by React components is translated into JavaScript at a lower level. Translation occurs via Babel. 
+JSX is like XML in that each tag must be closed. In HTML, a line break would look like `<br>` when in JSX it should be written `<br />`.
+
+## props
+Props are used to transmit data into components. They are added within the parentheses of the function:
+```
+const Hello = (props) => {
+  return(
+    <div>
+      <p>Sup {props.name}</p>
+    </div>
+}
+```
+
+Now when we call 
+```
+const App = () => {
+  return (
+    <div>
+      <Hello name="Harambe"/>
+    </div>
+  )
+}
+```
+ Hello Harambe will be returned.
+
+
+
+
