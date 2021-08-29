@@ -8,7 +8,7 @@ Using GIT-- via command line, through code editors and IDEs, GUI tools
 
 Most programmers use a combination of GUI tools and the command line (there are limitations of GUI tools).
 
-##Configuration
+## Configuration
 To start, it's important to configure GIT after it is downloaded locally.
 
 Configuration is done in the GIT BASH terminal. The following configurations should be done. 
