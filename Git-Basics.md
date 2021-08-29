@@ -12,16 +12,19 @@ Most programmers use a combination of GUI tools and the command line (there are 
 To start, it's important to configure GIT after it is downloaded locally.
 
 Configuration is done in the GIT BASH terminal. The following configurations should be done. 
-  git config --global user.name ""
-  git config --global user.email 
-  git config --global core.editor "code --wait" <-- makes VS code the core editor
-  git config --global -e
-  git config --global core.autoclrf true
-  
-  More info on config can be found by running:
-    git config --help or git config -h
+```
+git config --global user.name ""
+git config --global user.email 
+git config --global core.editor "code --wait" <-- makes VS code the core editor
+git config --global -e
+git config --global core.autoclrf true
+```
+More info on config can be found by running:
+```
+git config --help or git config -h
+```
 
-Initializing a repository:
+### Initializing a repository
   cd to the project folder. Run git init in the Git BASH terminal.
   Deleting a git repository: Run rm -rf .git in the Git BASH terminal.
 
