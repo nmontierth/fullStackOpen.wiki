@@ -1,4 +1,4 @@
-#GIT
+# GIT
 Two categories of Version Control Systems-- Centralized, Distributed
 
 > Centralized-- all team members connect to a single server and get their code from that server (single point of failure).
