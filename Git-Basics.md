@@ -90,7 +90,9 @@ Each commit stores the full content of the project along with an ID, message, da
   *********************************************************************************************************************************
   
 ### Short Status
-    `git status -s`
+```
+git status -s
+```
 Displays two columns-- the left one is the staging area, the right is the project directory.
 M --> modified
 A --> added
