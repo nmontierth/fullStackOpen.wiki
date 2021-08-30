@@ -64,6 +64,25 @@ console.log(rest) // [3,4]
 
 ```
 
+## Object methods and THIS
+The methods mentioned in this section are irrelevant in newer versions of React (that use Hooks), but is useful to know regardless.
 
+Methods can be attached to objects by defining fields as functions. Within a method, the values in the object can be referenced using the keyword `this`.
+
+```
+const dorian = {
+  name: 'Dorian Finney-Smith',
+  age: 28,
+  college: 'Virginia Tech',
+  position: 'Small Forward',
+  introduce: function() {
+    console.log(`At ${this.position}, from ${this.college}, welcome to the floor ${this.name}!!!!!`);
+  },
+}
+
+dorian.introduce()
+
+// "At Small Forward, from Virginia Tech, welcome to the floor Dorian Finney-Smith!!!!!"
+```
 
 
