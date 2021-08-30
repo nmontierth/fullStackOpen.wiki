@@ -39,6 +39,15 @@ const App = () => {
 ```
  Hello Harambe will be returned.
 
+# b. Javascript
+Node.js is a Javascript execution environment based on the Google Chrome V8 Javascript engine. 
+
+## Arrays
+`push` can be used to add a new item to an array. In React, however, it is recommended to use `concat` which also adds a new item to an array but does so by creating a new array and leaving the original unchanged. In general, immutable object are utilized in React.
+
+> Immutable Object: an object whose state cannot be modified after it is created.
+
+
 
 
 
