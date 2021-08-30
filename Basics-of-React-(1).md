@@ -2,12 +2,14 @@
 ## React Components
 Components are easy to create. The idea of React is that an entire application can be built using a bunch of simple, universal components. Components take the form of JS functions and are created in the following way:
 ```
+
 const Hello = () => {
   return(
     <div>
       <p>Sup foo</p>
     </div>
 }
+
 ```
 
 The contents of a React component should be contained within one root element `<div>ALL CONTENTS</div>`. Or, contents could be contained in a tabular fashion `[ALL CONTENTS]` or within a fragment `<>ALL CONTENTS</>`.
@@ -19,16 +21,19 @@ JSX is like XML in that each tag must be closed. In HTML, a line break would loo
 ## props
 Props are used to transmit data into components. They are added within the parentheses of the function:
 ```
+
 const Hello = (props) => {
   return(
     <div>
       <p>Sup {props.name}</p>
     </div>
 }
+
 ```
 
 Now when we call 
 ```
+
 const App = () => {
   return (
     <div>
@@ -36,6 +41,7 @@ const App = () => {
     </div>
   )
 }
+
 ```
  Hello Harambe will be returned.
 
@@ -50,6 +56,7 @@ Node.js is a Javascript execution environment based on the Google Chrome V8 Java
 `map` can also be used to create a new array by modifying another.
 
 ```
+
 const t = [1,2,3];
 const t2 = t.concat(4);
 const t3 = t.map(value => value *2)
@@ -58,6 +65,7 @@ const t3 = t.map(value => value *2)
 
 ### Destructive Placement Statement
 ```
+
 const [first, second, ...rest] = t2;
 console.log(first, second) // 1, 2
 console.log(rest) // [3,4]
@@ -70,6 +78,7 @@ The methods mentioned in this section are irrelevant in newer versions of React 
 Methods can be attached to objects by defining fields as functions. Within a method, the values in the object can be referenced using the keyword `this`.
 
 ```
+
 const dorian = {
   name: 'Dorian Finney-Smith',
   age: 28,
@@ -81,8 +90,35 @@ const dorian = {
 }
 
 dorian.introduce()
+  // "At Small Forward, from Virginia Tech, welcome to the floor Dorian Finney-Smith!!!!!"
 
-// "At Small Forward, from Virginia Tech, welcome to the floor Dorian Finney-Smith!!!!!"
 ```
 
+When a method is called by reference, is loses its knowledge of what the original `this` was.
+
+```
+
+const introduceDorian = dorian.introduce
+introduceDorian()
+  // "At , from , welcome to the floor !!!!!"
+
+```
+
+The same thing happens when we run into asynchronous functions:
+
+```
+
+setTimeout(dorian.introduce, 1000)
+  // "At , from , welcome to the floor !!!!!"
+
+```
+
+There are several ways around this, one is the `bind` method.
+
+```
+
+setTimeout(dorian.introduce.bind(dorian), 1000)
+  // "At Small Forward, from Virginia Tech, welcome to the floor Dorian Finney-Smith!!!!!"
+  
+```
 
