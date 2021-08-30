@@ -47,6 +47,22 @@ Node.js is a Javascript execution environment based on the Google Chrome V8 Java
 
 > Immutable Object: an object whose state cannot be modified after it is created.
 
+`map` can also be used to create a new array by modifying another.
+
+```
+const t = [1,2,3];
+const t2 = t.concat(4);
+const t3 = t.map(value => value *2)
+
+```
+
+### Destructive Placement Statement
+```
+const [first, second, ...rest] = t2;
+console.log(first, second) // 1, 2
+console.log(rest) // [3,4]
+
+```
 
 
 
