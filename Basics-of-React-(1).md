@@ -122,4 +122,32 @@ setTimeout(dorian.introduce.bind(dorian), 1000)
   
 ```
 
+## Classes
+Classes are a prototype in ES6 and simulate object-oriented programming classes. Objects are created from classes.
+
+```
+class Person {
+  constructor(name, age) {
+    this.name = name
+    this.age = age
+  }
+  greet() {
+    console.log(`hello my name is ${this.name} and I am ${this.age}`)
+  }
+}
+
+const dorian = new Person('Dorian Finney-Smith", 25)
+dorian.greet() // hello my name is Dorian Finney-Smith and I am 25
+```
+We will not use the class syntax in designing this application. Instead, the hook feature will be used in any instances where we would need a class object.
+
+## JavaScript Material
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
+https://github.com/getify/You-Dont-Know-JS
+https://javascript.info/
+
+# c. Component status and event handling
+
+
 
