@@ -148,6 +148,20 @@ https://github.com/getify/You-Dont-Know-JS
 https://javascript.info/
 
 # c. Component status and event handling
+## Destruction
+So that we don't need to write `props.name` each time we want to access that input, we can assign a variable `name` to `props.name` within the component. Destructurization can simplify this:
+
+```
+const Hello = (props) => {
+  const { name, age } = props
+```
+
+We can take this a step forward.
+```
+const Hello = ({ name, age }) => {
+}
+```
+
 
 
 
